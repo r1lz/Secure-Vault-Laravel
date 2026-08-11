@@ -1,16 +1,7 @@
 # 🔐 SecureVault
 
-<p align="center">
-  <img src="public/screenshots/dashboard.png" alt="SecureVault — User Vault Dashboard" width="100%">
-</p>
+![SecureVault Banner](art/securevault-readme-banner.png)
 
-<p align="center">
-  <img src="public/screenshots/admin.png" alt="SecureVault — Admin Panel" width="100%">
-</p>
-
-<p align="center">
-  <img src="public/screenshots/audit-log.png" alt="SecureVault — Audit Log" width="100%">
-</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Laravel-13.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
